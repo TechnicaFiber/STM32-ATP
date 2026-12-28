@@ -1,0 +1,3 @@
+../Core/Src/pin_scanner.c:24:13:SendString	16	static
+../Core/Src/pin_scanner.c:32:29:Scan_Single_Pin	48	static
+../Core/Src/pin_scanner.c:70:6:PinScanner_Run	1224	static

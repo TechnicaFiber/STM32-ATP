@@ -1,0 +1,6 @@
+../Core/Src/binary_protocol.c:22:6:BinaryProtocol_Init	24	static
+../Core/Src/binary_protocol.c:40:9:BinaryProtocol_IsActive	8	static
+../Core/Src/binary_protocol.c:46:6:BinaryProtocol_FeedByte	16	static
+../Core/Src/binary_protocol.c:61:10:BinaryProtocol_CalculateChecksum	24	static
+../Core/Src/binary_protocol.c:71:6:BinaryProtocol_SendTemperaturePacket	144	static
+../Core/Src/binary_protocol.c:137:6:BinaryProtocol_Process	40	static,ignoring_inline_asm

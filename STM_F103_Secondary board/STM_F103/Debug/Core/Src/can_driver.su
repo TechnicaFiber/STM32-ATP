@@ -1,0 +1,7 @@
+../Core/Src/can_driver.c:11:13:Detect_Hardware_NodeId	40	static
+../Core/Src/can_driver.c:39:10:CAN_Driver_GetNodeId	4	static
+../Core/Src/can_driver.c:44:9:CAN_Driver_GetNodeNumber	4	static
+../Core/Src/can_driver.c:49:9:CAN_Driver_GetFirstSensorNum	4	static
+../Core/Src/can_driver.c:55:9:CAN_Driver_GetSecondSensorNum	4	static
+../Core/Src/can_driver.c:60:6:CAN_Driver_Init	16	static
+../Core/Src/can_driver.c:84:19:CAN_Driver_SendTelemetry	56	static

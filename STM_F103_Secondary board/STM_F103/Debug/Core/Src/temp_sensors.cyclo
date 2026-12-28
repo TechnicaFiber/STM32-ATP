@@ -1,0 +1,4 @@
+../Core/Src/temp_sensors.c:9:6:TempSensors_Init	1
+../Core/Src/temp_sensors.c:15:6:TempSensors_Read	17
+../Core/Src/temp_sensors.c:55:13:TempSensors_GetSensor1	1
+../Core/Src/temp_sensors.c:60:13:TempSensors_GetSensor2	1

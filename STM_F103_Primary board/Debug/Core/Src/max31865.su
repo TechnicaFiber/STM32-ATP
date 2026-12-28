@@ -1,0 +1,9 @@
+../Core/Src/max31865.c:12:13:MAX31865_CS_Low	16	static
+../Core/Src/max31865.c:17:13:MAX31865_CS_High	16	static
+../Core/Src/max31865.c:25:6:MAX31865_WriteRegister	24	static
+../Core/Src/max31865.c:38:9:MAX31865_ReadRegister	40	static
+../Core/Src/max31865.c:54:6:MAX31865_ReadRegisters	72	static
+../Core/Src/max31865.c:77:9:MAX31865_ReadFault	16	static
+../Core/Src/max31865.c:85:6:MAX31865_ClearFault	24	static
+../Core/Src/max31865.c:94:6:MAX31865_Init	40	static
+../Core/Src/max31865.c:123:7:MAX31865_ReadTemperature	88	static

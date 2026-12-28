@@ -1,0 +1,6 @@
+../Core/Src/binary_protocol.c:22:6:BinaryProtocol_Init	1
+../Core/Src/binary_protocol.c:40:9:BinaryProtocol_IsActive	2
+../Core/Src/binary_protocol.c:46:6:BinaryProtocol_FeedByte	2
+../Core/Src/binary_protocol.c:61:10:BinaryProtocol_CalculateChecksum	2
+../Core/Src/binary_protocol.c:71:6:BinaryProtocol_SendTemperaturePacket	15
+../Core/Src/binary_protocol.c:137:6:BinaryProtocol_Process	23
